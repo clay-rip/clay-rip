@@ -38,7 +38,7 @@
 
 ## Socials + Contact
 
-[Bluesky - @clay.clickette.org](https://bsky.app/profile/clay.clickette.org)
+[Bluesky - @clay.clickette.org](https://bsky.app/profile/did:plc:huu2fhy7acz36c4ktqxaq6hj)
 
 [GitHub - /claytontdm](https://github.com/claytontdm)
 
