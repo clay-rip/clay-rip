@@ -38,12 +38,12 @@
 
 ## Socials + Contact
 
-[Bluesky - @clay.clickette.org](https://bsky.app/profile/did:plc:huu2fhy7acz36c4ktqxaq6hj)
+[Bluesky - @clay.clickette.org](https://bsky.app/profile/did:plc:huu2fhy7acz36c4ktqxaq6hj) - Recommended for public stuff
 
 [GitHub - /claytontdm](https://github.com/claytontdm)
 
-[Matrix (Beeper) - @claytontdm:beeper.com](https://matrix.to/#/@claytontdm:beeper.com)
+[Discord - @claytontdm](https://discord.com/users/838197580462293042) - Recommended for private stuff
 
-[Discord - @claytontdm](https://discord.com/users/838197580462293042)
+[Matrix (Beeper) - @claytontdm:beeper.com](https://matrix.to/#/@claytontdm:beeper.com) - Recommended for private stuff
 
-[Mastodon/Fedi - @claytontdm@mastodon.social](https://mastodon.social/@claytontdm) (Don't contact me here)
+[Mastodon/Fedi - @claytontdm@mastodon.social](https://mastodon.social/@claytontdm) - Don't contact me here
