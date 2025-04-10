@@ -46,4 +46,6 @@
 
 [Matrix (Beeper) - @claytontdm:beeper.com](https://matrix.to/#/@claytontdm:beeper.com) - Recommended for private stuff
 
+[Email - clay.891@proton.me](mailto:clay.891@proton.me) - I'll respond but don't expect it to be quick
+
 [Mastodon/Fedi - @claytontdm@mastodon.social](https://mastodon.social/@claytontdm) - Don't contact me here
