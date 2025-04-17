@@ -49,3 +49,7 @@
 [Email - clay.891@proton.me](mailto:clay.891@proton.me) - I'll respond but don't expect it to be quick
 
 [Mastodon/Fedi - @claytontdm@mastodon.social](https://mastodon.social/@claytontdm) - Don't contact me here
+
+---
+
+[![Profile views](https://komarev.com/ghpvc/?username=claytontdmbutoncodeberg&label=Profile%20views&color=0e75b6&style=for-the-badge)](#views)
