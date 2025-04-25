@@ -38,9 +38,13 @@
 
 ## Socials + Contact
 
+### [Keyoxide Proof](https://keyoxide.org/aspe%3Akeyoxide.org%3AJOHK7JGENOKADZCDASJEW2OVSU)
+
 [Bluesky - @clay.clickette.org](https://bsky.app/profile/did:plc:huu2fhy7acz36c4ktqxaq6hj) - Recommended for public stuff
 
 [GitHub - /claytontdm](https://github.com/claytontdm)
+
+[Codeberg - /claytontdm](https://codeberg.com/claytontdm)
 
 [Discord - @claytontdm](https://discord.com/users/838197580462293042) - Recommended for private stuff
 
