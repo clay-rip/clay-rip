@@ -48,6 +48,8 @@
 
 [Codeberg - /claytontdm](https://codeberg.com/claytontdm)
 
+[Forgejo (git.clickette.org) - /clay](https://git.clickette.org/clay)
+
 [Discord - @claytontdm](https://discord.com/users/838197580462293042) - Recommended for private stuff
 
 [Matrix (Beeper) - @claytontdm:beeper.com](https://matrix.to/#/@claytontdm:beeper.com) - Recommended for private stuff
