@@ -2,7 +2,7 @@
 
 ![vscode](https://api.statusbadges.me/badge/vscode/838197580462293042?style=for-the-badge) ![playing](https://api.statusbadges.me/badge/playing/838197580462293042?style=for-the-badge)
 
-##  Experience
+## 🛠️ Experience
 
 ### 🧑‍💻 Languages & Runtimes
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#languages)
