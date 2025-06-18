@@ -46,7 +46,7 @@
 
 [GitHub - /claytontdm](https://github.com/claytontdm)
 
-[Codeberg - /claytontdm](https://codeberg.com/claytontdm)
+[Codeberg - /claytontdm](https://codeberg.org/claytontdm)
 
 [Forgejo (git.clickette.org) - /clay](https://git.clickette.org/clay)
 
