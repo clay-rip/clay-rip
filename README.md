@@ -5,10 +5,10 @@
 > **Accounts on other Git forges:**
 >
 > [![Tangled - @clay.rip](https://img.shields.io/badge/Tangled-%40clay.rip-1F2937?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGNsYXNzPSJzaXplLTggdGV4dC1ibGFjayBkYXJrOnRleHQtd2hpdGUiIHZpZXdCb3g9IjAgMCAyNSAyNSI%2BPHBhdGggZmlsbD0iIzMzMyIgZD0iTTE2LjM1IDI0LjFjLS43OSAwLTEuMzktLjIzLTIuMDQtLjYyYTUuNSA1LjUgMCAwIDEtMi4xNS0yLjIyYy0uOCAxLTEuODkgMS42LTMuMSAxLjk1LS41MS4xNS0xLjQxLjMtMi45LS4yNGE1LjMgNS4zIDAgMCAxLTMuNTUtNS4yNSA1IDUgMCAwIDEgLjgtMi42NyA1LjYgNS42IDAgMCAxLTIuNzgtMy4zMkE2IDYgMCAwIDEgLjUgOS4yOCA1LjQgNS40IDAgMCAxIDQuMSA1LjFhNS41IDUuNSAwIDAgMSA0LjE4LTMuMiA1LjUgNS41IDAgMCAxIDMuNTMuNyA1LjM4IDUuMzggMCAwIDEgOS4yNSAyLjg1YzEuNS42IDIuNzUgMS44MiAzLjI0IDMuMzYuMzMuOTYuMzQgMi4wMi4xMyAzYTUuNiA1LjYgMCAwIDEtMi44NyAzLjU2YzAgLjI3LjkgMi4yNC43NSAzLjczYTUuMyA1LjMgMCAwIDEtMi44NCA0LjQ3Yy0uOTYuNTYtMi4wOS41NS0zLjEyLjU0bS00LjQ3LTUuMzRjMS4zMi0uMTUgMi4xOS0xLjMgMi44Ni0yLjM0LjMyLS40Ny41Ni0xIC44LTEuNS4zMS4yOC41OC44MiAxLjA4Ljk1LjUyLjE2IDEuMTMuMDMgMS40NS0uNDQuNjEtMS4xNC4zLTIuNTItLjA1LTMuN2E0IDQgMCAwIDAtMS4wNS0xLjg2Yy4xMi0uODItLjM3LTEuNjYtMS4wNy0yLjA5LS41OS40Ny0xLjQ5LjQ3LTIuMDYtLjAzLTEuMDkgMS4xMS0yLjEgMS4wOC0zLjA2LjItLjIyLS4yLS42MyAxLjItMi4wOS40YTkgOSAwIDAgMC0yLjA2IDIuMzVjLS41NiAxLjA1LTEuMTQgMS45OC0xLjIgMy4xMS0uMDIuNjcuNSAxLjM2IDEuMiAxLjMxLjcuMDYgMS4xOS0uNjMgMS43Mi0uOTIuMDguOTMuMTcgMS45My40OCAyLjgzYTIuNiAyLjYgMCAwIDAgMi44MyAxLjc1em0uNjgtMy41Yy0uNjQtLjQtLjMzLTEuMjUtLjM2LTEuODcuMDctLjc1LjEyLTEuNTQuNDYtMi4yMi4zNS0uNDkgMS4yMi0uMyAxLjI2LjMzLS4wMi42Mi0uMzEgMS4yNS0uMjggMS45LS4wNy41NS4wNiAxLjE2LS4xOSAxLjY1LS4yLjI4LS42LjM2LS44OS4yMW0tMi44LS4zNmMtLjYxLS4zMi0uNDItMS4xNS0uNTEtMS43My4wNy0uNjYgMC0xLjUuNTctMS45Ny41NC0uMzggMS4yOC4yNyAxLjAzLjg2LS4yOC43Ni0uMSAxLjU5LS4xIDIuMzUtLjEuNDUtLjU4LjctMSAuNSIvPjwvc3ZnPg%3D%3D&logoColor=000&labelColor=fff)
-](https://tangled.org/did:plc:huu2fhy7acz36c4ktqxaq6hj) [![Codeberg - /claytontdm](https://img.shields.io/badge/Codeberg-%2Fclaytontdm-082437?style=flat-square&logo=codeberg&logoColor=FFF&labelColor=2185D0)
-](https://codeberg.org/claytontdm) [![GitHub - /claytontdm](https://img.shields.io/badge/GitHub-ClaytonTDM-262C36?style=flat-square&logo=github&logoColor=FFF&labelColor=181717)
-](https://github.com/claytontdm) [![GitLab - /claytontdm](https://img.shields.io/badge/GitLab-%2Fclaytontdm-1f1C2e?style=flat-square&logo=gitlab&logoColor=FFF&labelColor=FC6D26)
-](https://gitlab.com/claytontdm)
+](https://tangled.org/did:plc:huu2fhy7acz36c4ktqxaq6hj) [![Codeberg - /clay_rip](https://img.shields.io/badge/Codeberg-%40clay--rip-082437?style=flat-square&logo=codeberg&logoColor=FFF&labelColor=2185D0)
+](https://codeberg.org/clay-rip) [![GitHub - /clay-rip](https://img.shields.io/badge/GitHub-%40clay--rip-262C36?style=flat-square&logo=github&logoColor=FFF&labelColor=181717)
+](https://github.com/clay-rip) [![GitLab - /clay.rip](https://img.shields.io/badge/GitLab-%40clay.rip-1f1C2e?style=flat-square&logo=gitlab&logoColor=FFF&labelColor=FC6D26)
+](https://gitlab.com/clay.rip)
 
 ## 🛠️ Experience
 
@@ -63,13 +63,13 @@
 
 ⭐ [Bluesky - @clay.rip](https://bsky.app/profile/did:plc:huu2fhy7acz36c4ktqxaq6hj)
 
-⭐ [Codeberg - /claytontdm](https://codeberg.com/claytontdm)
+⭐ [Codeberg - /clay-rip](https://codeberg.com/clay-rip)
 
-[GitHub - /claytontdm](https://github.com/claytontdm)
+[GitHub - /clay-rip](https://github.com/clay-rip)
 
 [Tangled - @clay.rip](https://tangled.org/did:plc:huu2fhy7acz36c4ktqxaq6hj)
 
-[GitLab - /claytontdm](https://gitlab.com/claytontdm)[^2]
+[GitLab - /clay.rip](https://gitlab.com/clay.rip)[^2]
 
 ## 📨 Private Contact
 
