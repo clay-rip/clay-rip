@@ -76,7 +76,7 @@
 
 ⭐ [Signal - clay.891](https://signal.me/#eu/VDqT3l_CDQakP76IlIa1z8gQA3FD1w1jKMO46y2RMULIR0d0Hc9CKb_hdfSbF76K)
 
-[Matrix - @clay891:beeper.com](https://matrix.to/#/@clay891:beeper.com)
+⭐ [Matrix - @clay891:beeper.com](https://matrix.to/#/@clay891:beeper.com)
 
 [Discord - @clay.rip](https://discord.com/users/838197580462293042)
 
