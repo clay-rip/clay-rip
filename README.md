@@ -27,6 +27,7 @@
 [![Markdown](https://img.shields.io/badge/Markdown-03A7DD?style=for-the-badge&logo=markdown&logoColor=FFF)](#%EF%B8%8F-markupother-languages)
 
 ### 📚 Libraries/Frameworks
+[![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=FFF)](#-librariesframeworks)
 [![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=FFF)](#-librariesframeworks)
 [![Express](https://img.shields.io/badge/Express-272E35?style=for-the-badge&logo=express&logoColor=FFF)](#-librariesframeworks)
 [![ESBuild](https://img.shields.io/badge/ESBuild-FFCF00?style=for-the-badge&logo=esbuild&logoColor=000)](#-librariesframeworks)
@@ -36,7 +37,7 @@
 
 ### 🧑‍💻 Learning
 
-[![Svelte(Kit)](https://img.shields.io/badge/Svelte(Kit)-FF3E00?style=for-the-badge&logo=svelte&logoColor=FFF)](#%E2%80%8D-learning)
+[![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=FFF)](#%E2%80%8D-learning)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=FFF)](#%E2%80%8D-learning)
 
 ### 💻 Operating Systems
